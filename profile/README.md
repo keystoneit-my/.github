@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keystoneit-my/.github/main/profile/github-banner-dark.png" />
-  <img src="https://raw.githubusercontent.com/keystoneit-my/.github/main/profile/github-banner-light.png" alt="Keystone. Free, open tools for Malaysian businesses." width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/keystoneit-my/.github/main/profile/github-banner-light.png" alt="Keystone. Free, open tools for Malaysian businesses." width="100%" />
 
 Keystone IT is a design and development studio for businesses in Malaysia. This is where our free tools live. Use them, change them, and share them.
 
